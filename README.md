@@ -129,3 +129,9 @@ GitHub: github.com/rezaanalytics-byte
 9.	ResNet: Deep Residual Learning for Image Recognition (He et al., 2016)
 10.	YOLO: You Only Look Once (Redmon et al., 2016)
 
+## 📥 دانلود مدل
+
+مدل آموزش‌دیده (42.7 MB):
+
+[دانلود weld_model_v6.pth](https://github.com/rezaanalytics-byte/weld-defect-detection/releases/download/v1.0.0/weld_model_v6.pth)
+
