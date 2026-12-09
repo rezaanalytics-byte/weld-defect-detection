@@ -135,3 +135,9 @@ GitHub: github.com/rezaanalytics-byte
 
 [دانلود weld_model_v6.pth](https://github.com/rezaanalytics-byte/weld-defect-detection/releases/download/v1.0.0/weld_model_v6.pth)
 
+
+
+
+
+<img width="1585" height="817" alt="image" src="https://github.com/user-attachments/assets/764a7aa4-167c-4e01-befe-5621d205f665" />
+
