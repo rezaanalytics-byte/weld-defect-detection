@@ -1,3 +1,12 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/version-v1.0.0-blue?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/F1_Score-83.4%25-green?style=for-the-badge" alt="F1">
+  <img src="https://img.shields.io/badge/Python-3.11+-yellow?style=for-the-badge&logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/License-MIT-red?style=for-the-badge" alt="License">
+</p>
+
+
+
 سیستم تشخیص عیوب جوش
 Weld Defect Detection System
 
